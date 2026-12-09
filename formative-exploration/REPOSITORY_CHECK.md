@@ -1,0 +1,5 @@
+# Repository packaging check
+
+The repository was assembled from the December 2026 submission replication archive. All retained source programs, CSV outputs and reference figure files are byte-identical to that archive. The internal bibliography audit and redundant submission-specific readme were omitted. README.md, CITATION.cff and .gitignore were added for repository use.
+
+The default reproduction command and archived diagnostic check were executed successfully from the extracted repository on Python 3.13.5. Ten figures and two comparison tables were generated. Maximum absolute discrepancy in standardized comparisons relative to archived values was 0 for the network and 4.44e-16 for the supplementary comparison. The archived comparisons contain 576 network and 174 defined supplementary z-statistics (six undefined due to zero combined standard errors). The archived output files were restored after the test to preserve their exact contents. The full stochastic simulations were not rerun for repository packaging; see FRESH_VERIFICATION.md for the earlier full-size verification and limitations.

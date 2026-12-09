@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these replication materials, please cite the associated manuscript and this repository."
+title: "How Environments Shape Preferences: Formative Exploration and the Persistence of Early Disadvantage — Replication Materials"
+authors:
+  - family-names: Brocas
+    given-names: Isabelle
+    affiliation: University of Southern California
+version: "1.0.0"
+type: software
