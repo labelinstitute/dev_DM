@@ -30,6 +30,8 @@ In this repository you will find the code, data and instructions for the followi
 * [“Dynamic coordination in efficient and fair strategies: a developmental perspective” (2025)](https://github.com/labelinstitute/dev_DM/tree/main/Coordination)
 
 * ["Academic achievement helps coordination on mutually advantageous outcomes" (2025)](https://github.com/labelinstitute/dev_DM/tree/main/Coordination&AcademicAchievement)
+
+* [How Environments Shape Preferences: Formative Exploration and the Persistence of Early Disadvantage (2026, working paper)](formative-exploration)
   
 
  
